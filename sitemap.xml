@@ -1,5 +1,381 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.drashiq.com/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
-  <url><loc>https://www.drashiq.com/assets/cv/Dr_Md_Ashiqur_Rahman_Public_CV.pdf</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.drashiq.com/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/reconstructive-microsurgery/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/reconstructive-microsurgery/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/reconstructive-microsurgery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/reconstructive-microsurgery/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/reconstructive-microsurgery/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/reconstructive-microsurgery/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/reconstructive-microsurgery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/reconstructive-microsurgery/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/paediatric-plastic-surgery/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/paediatric-plastic-surgery/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/paediatric-plastic-surgery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/paediatric-plastic-surgery/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/paediatric-plastic-surgery/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/paediatric-plastic-surgery/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/paediatric-plastic-surgery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/paediatric-plastic-surgery/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/aesthetic-regenerative-surgery/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/aesthetic-regenerative-surgery/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/aesthetic-regenerative-surgery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/aesthetic-regenerative-surgery/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/aesthetic-regenerative-surgery/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/aesthetic-regenerative-surgery/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/aesthetic-regenerative-surgery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/aesthetic-regenerative-surgery/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/keloid-scar-revision-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/keloid-scar-revision-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/keloid-scar-revision-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/keloid-scar-revision-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/keloid-scar-revision-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/keloid-scar-revision-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/keloid-scar-revision-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/keloid-scar-revision-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/burn-contracture-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/burn-contracture-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/burn-contracture-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/burn-contracture-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/burn-contracture-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/burn-contracture-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/burn-contracture-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/burn-contracture-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/microsurgery-limb-salvage-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/microsurgery-limb-salvage-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/microsurgery-limb-salvage-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/microsurgery-limb-salvage-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/microsurgery-limb-salvage-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/microsurgery-limb-salvage-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/microsurgery-limb-salvage-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/microsurgery-limb-salvage-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/hand-trauma-trigger-finger-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/hand-trauma-trigger-finger-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/hand-trauma-trigger-finger-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/hand-trauma-trigger-finger-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/hand-trauma-trigger-finger-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/hand-trauma-trigger-finger-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/hand-trauma-trigger-finger-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/hand-trauma-trigger-finger-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/lower-limb-orthoplastic-reconstruction-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/lower-limb-orthoplastic-reconstruction-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/lower-limb-orthoplastic-reconstruction-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/lower-limb-orthoplastic-reconstruction-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/lower-limb-orthoplastic-reconstruction-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/lower-limb-orthoplastic-reconstruction-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/lower-limb-orthoplastic-reconstruction-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/lower-limb-orthoplastic-reconstruction-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/diabetic-foot-chronic-wound-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/diabetic-foot-chronic-wound-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/diabetic-foot-chronic-wound-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/diabetic-foot-chronic-wound-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/diabetic-foot-chronic-wound-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/diabetic-foot-chronic-wound-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/diabetic-foot-chronic-wound-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/diabetic-foot-chronic-wound-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/oncologic-head-neck-reconstruction-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/oncologic-head-neck-reconstruction-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/oncologic-head-neck-reconstruction-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/oncologic-head-neck-reconstruction-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/oncologic-head-neck-reconstruction-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/oncologic-head-neck-reconstruction-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/oncologic-head-neck-reconstruction-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/oncologic-head-neck-reconstruction-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/cleft-lip-palate-surgery-bangladesh/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/cleft-lip-palate-surgery-bangladesh/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/cleft-lip-palate-surgery-bangladesh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/cleft-lip-palate-surgery-bangladesh/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/cleft-lip-palate-surgery-bangladesh/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/cleft-lip-palate-surgery-bangladesh/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/cleft-lip-palate-surgery-bangladesh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/cleft-lip-palate-surgery-bangladesh/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/congenital-hand-syndactyly-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/congenital-hand-syndactyly-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/congenital-hand-syndactyly-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/congenital-hand-syndactyly-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/congenital-hand-syndactyly-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/congenital-hand-syndactyly-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/congenital-hand-syndactyly-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/congenital-hand-syndactyly-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/paediatric-vascular-anomalies-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/paediatric-vascular-anomalies-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/paediatric-vascular-anomalies-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/paediatric-vascular-anomalies-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/paediatric-vascular-anomalies-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/paediatric-vascular-anomalies-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/paediatric-vascular-anomalies-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/paediatric-vascular-anomalies-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/paediatric-craniofacial-ear-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/paediatric-craniofacial-ear-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/paediatric-craniofacial-ear-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/paediatric-craniofacial-ear-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/paediatric-craniofacial-ear-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/paediatric-craniofacial-ear-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/paediatric-craniofacial-ear-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/paediatric-craniofacial-ear-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/paediatric-burn-scar-care-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/paediatric-burn-scar-care-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/paediatric-burn-scar-care-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/paediatric-burn-scar-care-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/paediatric-burn-scar-care-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/paediatric-burn-scar-care-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/paediatric-burn-scar-care-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/paediatric-burn-scar-care-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/facial-aesthetic-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/facial-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/facial-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/facial-aesthetic-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/facial-aesthetic-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/facial-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/facial-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/facial-aesthetic-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/breast-chest-aesthetic-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/breast-chest-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/breast-chest-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/breast-chest-aesthetic-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/breast-chest-aesthetic-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/breast-chest-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/breast-chest-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/breast-chest-aesthetic-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/body-contouring-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/body-contouring-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/body-contouring-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/body-contouring-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/body-contouring-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/body-contouring-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/body-contouring-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/body-contouring-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/intimate-reconstructive-aesthetic-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/intimate-reconstructive-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/intimate-reconstructive-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/intimate-reconstructive-aesthetic-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/intimate-reconstructive-aesthetic-surgery-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/intimate-reconstructive-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/intimate-reconstructive-aesthetic-surgery-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/intimate-reconstructive-aesthetic-surgery-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/procedures/hand-skin-regenerative-medicine-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/hand-skin-regenerative-medicine-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/hand-skin-regenerative-medicine-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/hand-skin-regenerative-medicine-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/procedures/hand-skin-regenerative-medicine-dhaka/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/procedures/hand-skin-regenerative-medicine-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/procedures/hand-skin-regenerative-medicine-dhaka/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/procedures/hand-skin-regenerative-medicine-dhaka/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/chamber-appointment-kakrail/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/chamber-appointment-kakrail/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/chamber-appointment-kakrail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/chamber-appointment-kakrail/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/chamber-appointment-kakrail/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/chamber-appointment-kakrail/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/chamber-appointment-kakrail/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/chamber-appointment-kakrail/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/about-dr-ashiq/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/about-dr-ashiq/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/about-dr-ashiq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/about-dr-ashiq/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/about-dr-ashiq/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/about-dr-ashiq/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/about-dr-ashiq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/about-dr-ashiq/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/research-publications/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/research-publications/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/research-publications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/research-publications/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/research-publications/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/research-publications/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/research-publications/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/research-publications/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/academy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/academy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/academy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/academy/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/academy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/academy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/academy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/academy/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/privacy-policy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/privacy-policy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/privacy-policy/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/medical-disclaimer/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/medical-disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/medical-disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/medical-disclaimer/"/>
+  </url>
+  <url>
+    <loc>https://www.drashiq.com/bn/medical-disclaimer/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.drashiq.com/medical-disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://www.drashiq.com/bn/medical-disclaimer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.drashiq.com/medical-disclaimer/"/>
+  </url>
 </urlset>

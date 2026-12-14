@@ -1,6 +1,22 @@
-# Deploying www.drashiq.com v2.2 to Hostinger Business Web Hosting via GitHub Auto-Deploy
+# Hostinger GitHub Auto-Deploy & Post-Launch SEO Guide (`www.drashiq.com` v3.0)
 
-1. Create a **Private** repository named `drashiq-website` on `https://github.com/drashiqps` and upload all files from this ZIP to `main`.
-2. In **Hostinger hPanel → Websites → drashiq.com → File Manager**, back up your old `public_html` as a ZIP, then clear `public_html`.
-3. Go to **hPanel → Advanced → Git**, connect `drashiqps/drashiq-website` (`main` branch, install path blank), click **Create**, and copy the **Auto Deployment Webhook URL**.
-4. In GitHub → `drashiq-website` → **Settings → Webhooks → Add webhook**, paste the URL (`application/x-www-form-urlencoded`) and save.
+## 1. Deploy to GitHub (`github.com/drashiqps/drashiq-website`)
+1. Unzip `drashiq-website-v3.zip` and replace the root contents of your local `drashiq-website` repository (keeping `.git/` intact).
+2. Ensure hidden files `.htaccess` and `.github/workflows/youtube-sync.yml` are included in your commit.
+3. Commit and push to your Hostinger-connected branch (`main`):
+   ```bash
+   git add -A
+   git commit -m "Upgrade www.drashiq.com to v3.0 pre-rendered bilingual static architecture"
+   git push origin main
+   ```
+4. Hostinger Business GitHub Auto-Deploy will publish all 54 pre-rendered static HTML pages, `.htaccess`, `robots.txt`, `404.html`, and `sitemap.xml` directly without requiring a Node build step.
+
+## 2. Post-Deploy Verification & Search Console Checklist
+- **HTTPS & Canonical Redirect Test:** Verify `http://drashiq.com` and `https://drashiq.com` both 301-redirect to `https://www.drashiq.com/`, and `/vite.svg` returns HTTP `404`.
+- **Google Search Console:**
+  1. Submit `https://www.drashiq.com/sitemap.xml` under **Sitemaps**.
+  2. Use **URL Inspection -> Request Indexing** on `/`, `/bn/`, `/chamber-appointment-kakrail/`, and the 6 priority procedure pages.
+  3. Confirm legacy `/vite.svg` drops out as `404` during recrawl.
+- **Bing Webmaster Tools:** Verify `https://www.drashiq.com/` and submit `https://www.drashiq.com/sitemap.xml` (critical for ChatGPT/Copilot search indexing).
+- **Hostinger Email Alias:** Create `appointments@drashiq.com` forwarding to `drashiqps@gmail.com` in hPanel -> Emails; once live and tested, update `email` in `v3_data.py` if desired.
+- **Domain Renewal Reminder:** Renew `drashiq.com` before `2026-12-28` to prevent downtime.
