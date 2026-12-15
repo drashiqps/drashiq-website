@@ -165,7 +165,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   border-radius: 20px; overflow: hidden; border: 1px solid rgba(212, 175, 55, 0.45);
   background: var(--navy); box-shadow: 0 20px 50px rgba(0,0,0,0.45);
 }
-.hero-portrait-card img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; object-position: 68% 15%; }
+.hero-portrait-card img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; object-position: 60% 18%; }
 
 /* High-on-Page Chamber Strip */
 .chamber-bar {
@@ -361,3 +361,110 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   box-shadow: 0 -6px 24px rgba(11,31,58,0.1);
 }
 @media (min-width: 1024px) { .mobile-book-bar { display: none; } }
+
+
+/* === OPTION 2 PALETTE OVERRIDE: Olive Green + Deep Navy + Deep Crimson Red + Metallic Gold + Crisp White === */
+:root {
+  --olive-deep: #293817;
+  --olive: #3D4F22;
+  --olive-soft: #4F6330;
+  --crimson: #8B1E24;
+  --crimson-hover: #70161B;
+  --navy: #0B1F3A;
+  --navy-deep: #071529;
+  --gold: #D4AF37;
+  --gold-light: #E8CC6B;
+  --gold-dark: #8A6B11;
+  --emerald: #8B1E24;
+  --emerald-hover: #70161B;
+  --teal: #3D4F22;
+  --bg: #FFFFFF;
+}
+
+/* Crisp White Header with Gold underline & Crimson Red Appointment CTA */
+.site-header {
+  background: #FFFFFF;
+  border-bottom: 2px solid rgba(212, 175, 55, 0.45);
+}
+.desktop-nav a:hover, .desktop-nav a[aria-current="page"] {
+  color: var(--crimson);
+  border-bottom-color: var(--gold);
+}
+.lang-switch .active { background: var(--olive); color: #FFFFFF; }
+
+/* Dark Olive Green Signature Hero & Inner Page Banners */
+.hero, .page-hero {
+  background: linear-gradient(135deg, #273616 0%, #3D4F22 58%, #223012 100%);
+  border-bottom: 3px solid var(--gold);
+}
+.hero-portrait-card {
+  border: 2px solid rgba(212, 175, 55, 0.7);
+  background: var(--olive-deep);
+}
+
+/* Primary Crimson Red CTAs on Hero & Booking Cards */
+.hero .btn-gold, .booking-box .btn-gold, .section-dark .btn-gold {
+  background: var(--crimson);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+.hero .btn-gold:hover, .booking-box .btn-gold:hover, .section-dark .btn-gold:hover {
+  background: var(--crimson-hover);
+}
+.btn-outline-light {
+  border-color: rgba(212, 175, 55, 0.75);
+  color: #FFFFFF;
+}
+.btn-outline-light:hover {
+  background: rgba(212, 175, 55, 0.16);
+}
+
+/* Deep Navy Chamber Information Strip (High Contrast Anchor) */
+.chamber-bar {
+  background: var(--navy);
+  color: #F8FAFC;
+  border-bottom: 2px solid var(--gold);
+}
+
+/* Crisp Pure White Sections & Cards with Olive/Gold Pills */
+.section { background: #FFFFFF; }
+.card {
+  background: #FFFFFF;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+}
+.card:hover {
+  border-color: var(--olive);
+  box-shadow: 0 12px 30px rgba(61, 79, 34, 0.12);
+}
+.pill {
+  background: #F4F6EF;
+  color: var(--olive-deep);
+  border-color: rgba(61, 79, 34, 0.28);
+}
+.pill-emerald {
+  background: #F2F5EB;
+  color: #2B3B18;
+  border-color: rgba(61, 79, 34, 0.4);
+}
+.pill-gold {
+  background: rgba(212, 175, 55, 0.16);
+  color: #7A5C0C;
+  border-color: rgba(212, 175, 55, 0.55);
+}
+.link-arrow { color: var(--olive); }
+.link-arrow:hover { color: var(--crimson); }
+
+/* Deep Navy Dark Band, Booking Box & Footer */
+.section-dark {
+  background: var(--navy-deep);
+  border-top: 3px solid var(--gold);
+  border-bottom: 3px solid var(--gold);
+}
+.booking-box {
+  background: var(--navy);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+}
+.site-footer {
+  background: var(--navy-deep);
+  border-top: 3px solid var(--gold);
+}
